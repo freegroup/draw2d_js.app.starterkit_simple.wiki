@@ -1,2 +1,3 @@
 Welcome to the draw2d_js.app.starterkit_simple wiki!
 ...
+Thanks for reading.
